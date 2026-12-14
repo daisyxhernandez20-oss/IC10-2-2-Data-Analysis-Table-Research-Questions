@@ -1,0 +1,51 @@
+---
+title: "IC10-2-2: Data Analysis Table, Research Questions"
+subtitle: "Case 31: Employees Federal Credit Union"
+author: "Daisy Hernandez"
+date: today
+format:
+  html:
+    toc: true
+    number-sections: false
+    embed-resources: true
+    theme: cosmo
+---
+
+## Research Questions and Hypotheses
+
+* **R1:** Why do people join the Credit Union?
+* **R2:** Why do members use other financial institutions when they need to borrow funds?
+* **R3:** What are the members' attitudes and beliefs about the proficiencies of credit union employees?
+* **R4:** Are there any perceived differences on (a) attitude towards employee proficiencies, (b) awareness of services, and (c) operational effectiveness between members who live in the area of the firm's headquarters and members who live elsewhere?
+* **R5:** How well are the members aware of the services offered by the credit union?
+* **R6:** What are the members' attitudes and beliefs about how effectively the credit union is operated?
+* **H1:** Members' awareness of the regular share accounts will influence their opinions on how well the current financial services provided by the credit union meet their needs.
+* **H2:** Members will not be different in their opinion on CU's loan rate (Q8r) and the degree to which they agree that CU's loan rate is lower than competitors (Q30).
+
+## Data Analysis Table
+
+| Hypothesis / RQ | Constructs & Their Role | Operationalization of the Constructs | Scale | Statistical Test |
+|----|----|----|----|----|
+| **R1** | Reasons to join the Credit Union (descriptive) | Q7r | Interval | Descriptive statistics, followed by one group t-test (test value = 3, scale midpoint) |
+| **R2** | Opinion of CU loan rates (descriptive)<br>Currently has a loan with the CU (descriptive)<br>Belief that CU rates are lower (descriptive)<br>Promptness of loan processing (descriptive)<br>Simplicity of loan applications (descriptive) | Q8r<br>Q27<br>Q30<br>Q32<br>Q34 | Interval<br>Nominal (1 = yes, 2 = no)<br>Interval<br>Interval<br>Interval | Descriptive statistics, followed by one group t-test for Q8r, Q30, Q32 and Q34<br>Frequency distribution, followed by chi-square goodness of fit test for Q27 |
+| **R3** | Attitudes towards employee proficiencies | Q3 to Q6 | Interval | DS and reliability / factor analysis, followed by one group t-test |
+| **R4a** | Member residence (I.V.)<br>Attitudes towards employee proficiencies (D.V.) | Q38<br>Att_Employee (employee_proficiency_index) | Nominal (1 = yes, 2 = no)<br>Interval | Descriptive statistics, followed by independent groups t-test |
+| **R4b** | Member residence (I.V.)<br>Awareness of services (D.V.) | Q38<br>Q13r to Q26r | Nominal (1 = yes, 2 = no)<br>Ordinal | Two-way cross-tabulation, followed by chi-square test of independence |
+| **R4c** | Member residence (I.V.)<br>Attitude toward operational effectiveness (D.V.) | Q38<br>Q9r to Q10r<br>Q11 to Q12rc<br>Q31 to Q34<br>Q37r | Nominal (1 = yes, 2 = no)<br>Interval<br>Nominal<br>Interval<br>Interval | Descriptive statistics, followed respectively by:<br>Independent groups t-test (Q9r to Q10r)<br>Chi-square test of independence (Q11 to Q12rc)<br>Independent groups t-test (Q31 to Q34)<br>Independent groups t-test (Q37r) |
+| **R5** | Awareness of services (descriptive) | Q13r to Q26r | Ordinal | Descriptive statistics (frequency distributions, percentages, median and mode), followed by chi-square goodness of fit test |
+| **R6** | Attitude toward operational effectiveness (descriptive) | Q9r to Q10r<br>Q11 to Q12rc<br>Q31 to Q34<br>Q37r | Interval<br>Nominal<br>Interval<br>Interval | Descriptive statistics, followed by one group t-test (Q9r to Q10r)<br>Frequency distribution, followed by chi-square goodness of fit test (Q11 to Q12rc)<br>Descriptive statistics, followed by one group t-test (Q31 to Q34)<br>Descriptive statistics, followed by one group t-test (Q37r) |
+| **H1** | Members' awareness of the regular share account (I.V.)<br>The degree to which the current financial services meet the needs of the members (D.V.) | Q13r<br>Q33 | Ordinal<br>Interval | One-way ANOVA (Q33 means compared across the three awareness groups), followed by post hoc tests |
+| **H2** | Member opinion on CU's rate charge (Test variable 1)<br>Member agreement that CU's loan rates are lower than competitors (Test variable 2) | Q8r<br>Q30 | Interval<br>Interval | Paired samples t-test |
+
+## Notes on Test Choices
+
+* **One group t-test:** used for descriptive interval items, comparing each mean against the scale midpoint of 3.
+* **Independent groups t-test:** used when a two-group nominal I.V. (Q38) is compared on an interval D.V.
+* **Chi-square:** used when both variables are categorical (nominal or ordinal), or to test whether one categorical variable's frequencies differ from equal shares.
+* **One-way ANOVA (H1):** Q13r has three groups and Q33 is interval, so an ANOVA compares more than two group means.
+* **Paired samples t-test (H2):** the same members answered both Q8r and Q30 on five point scales, so the two means are compared within each person.
+
+## Appendix: GitHub Pages link {.unnumbered}
+
+* [GitHub Pages report](https://daisyxhernandez20-oss.github.io/IC10-2-2-Data-Analysis-Table-Case-31/)
+* [GitHub Repo](https://github.com/daisyxhernandez20-oss/IC10-2-2-Data-Analysis-Table-Case-31)
