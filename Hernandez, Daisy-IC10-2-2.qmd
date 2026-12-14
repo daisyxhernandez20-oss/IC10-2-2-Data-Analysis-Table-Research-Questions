@@ -47,5 +47,5 @@ format:
 
 ## Appendix: GitHub Pages link {.unnumbered}
 
-* [GitHub Pages report](https://daisyxhernandez20-oss.github.io/IC10-2-2-Data-Analysis-Table-Case-31/)
-* [GitHub Repo](https://github.com/daisyxhernandez20-oss/IC10-2-2-Data-Analysis-Table-Case-31)
+* [GitHub Pages report](https://daisyxhernandez20-oss.github.io/IC10-2-2-Data-Analysis-Table-Research-Questions/)
+* [GitHub Repo](https://github.com/daisyxhernandez20-oss/IC10-2-2-Data-Analysis-Table-Research-Questions)
